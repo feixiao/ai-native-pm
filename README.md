@@ -79,6 +79,7 @@ npx ai-native-pm list
 | **06. 产品工作的边界** | [06-product-boundaries.md](./01-pm-handbook/06-product-boundaries.md) | **产品工作的边界与权责划分**：以端侧 AI 语音伴侣与 Mock 车控为例，拆解 Why & What 禁飞区、范围防护、RACI 矩阵，以及全 AI 化出 PRD（含红队自检）与可交互原型（内置状态切换器）的边界守则 |
 | **07. 独立开发产品手册** | [07-independent-product.md](./01-pm-handbook/07-independent-product.md) | **独立开发者产品实战手册**：从个人约束选题、问题验证与证据分级，到薄切片 MVP、一人周循环、小范围发布、指标分层、红队自检与 30 天起步计划 |
 | **08. 独立开发 vs 大厂协商** | [08-solo-builder-vs-corporate-pm.md](./01-pm-handbook/08-solo-builder-vs-corporate-pm.md) | **独立开发者的 PM 之道**：从“内部撕扯协调”到“自我无情仲裁”，六大维度剧烈蜕变、一页 MVP 契约、单人周冲刺与 11 维自检红队军规 |
+| **09. 如何做好一个 AI PM** | [09-how-to-be-an-ai-pm.md](./01-pm-handbook/09-how-to-be-an-ai-pm.md) | **AI 智能体产品经理实战指南**：从概率思维、指标三角（质量/延迟/成本）、System Prompt 契约，到黄金评测集 (Eval)、Trace 链路 Bad Case 归因与防破产生产护栏 |
 
 ---
 

@@ -106,7 +106,8 @@ pm/
 │   ├── 05-glossary.md        # 40+ 产品术语（全技术概念类比版）
 │   ├── 06-product-boundaries.md # 权责边界划分与 RACI 矩阵
 │   ├── 07-independent-product.md # 独立开发者产品实战手册（选题/验证/MVP/发布/经营）
-│   └── 08-solo-builder-vs-corporate-pm.md # 独立开发者 PM 指南（自我仲裁与大厂协商异构）
+│   ├── 08-solo-builder-vs-corporate-pm.md # 独立开发者 PM 指南（自我仲裁与大厂协商异构）
+│   └── 09-how-to-be-an-ai-pm.md # AI 智能体产品经理实战指南（概率思维/指标三角/评测集/Trace归因）
 ├── 02-ai-skills/             # 🤖 AI 全链路提效指南与工业级 Prompt 模板（每技能一指南，1:1 对应 §4 技能表）
 │   ├── 01-market-research.md # 市场扫描、竞品逆向与差评挖掘（对应 `pm-market-competitor`）
 │   ├── 02-user-research.md   # 《The Mom Test》非引导访谈与痛点聚类（对应 `pm-user-insight`）

@@ -146,6 +146,7 @@
 | **设计编辑与手感调参**| `06-product-boundaries.md` | `11-design-editor.md` | `pm-design-editor` |
 | **数据分析与异动排查**| `05-glossary.md` | `05-data-analysis.md` | `pm-data-analyst` |
 | **独立开发与极窄切片**| `07-independent-product.md` | `07-solo-ai-workflow.md` | `pm-solo-builder` |
+| **AI智能体产品实战**  | `09-how-to-be-an-ai-pm.md`  | `03-prd-writing.md` / `07-solo-ai-workflow.md` | `pm-prd-copilot` / `pm-solo-builder` |
 
 ---
 
