@@ -120,7 +120,8 @@ pm/
 │   ├── 10-security-compliance.md # 安全合规需求产品化（对应 `pm-security-compliance`）
 │   ├── 11-design-editor.md    # AI-Native 设计编辑、DialKit 手感调参（对应 `pm-design-editor`）
 │   ├── 12-ux-audit.md         # 产品体验走查与尼尔森可用性审计（对应 `pm-ux-audit`）
-│   └── 13-release-gtm.md      # 发版护栏、Feature Flag 与 GTM 首发（对应 `pm-release-gtm`）
+│   ├── 13-release-gtm.md      # 发版护栏、Feature Flag 与 GTM 首发（对应 `pm-release-gtm`）
+│   └── 14-true-demand.md      # 梁宁《真需求》独立开发需求研究与求真指南（对应 `pm-true-demand`）
 ├── .agents/skills/           # ⚡ 原生 Agent Skills（遵循跨平台 SKILL.md 规范）
 │   ├── pm-prd-copilot/       # PRD 自动化撰写与红队安全审查
 │   ├── pm-market-competitor/ # 竞品逆向拆解与商业模式调研
@@ -134,6 +135,7 @@ pm/
 │   ├── pm-design-editor/     # AI-Native 设计编辑：草图转译/DialKit调参/冷血减法去AI味
 │   ├── pm-ux-audit/          # 体验走查与UAT门禁：尼尔森十大原则/边缘压测/P0阻塞打回
 │   ├── pm-release-gtm/       # 发版护栏与GTM：Feature Flag灰度/1分钟回滚/Changelog发布
+│   ├── pm-true-demand/       # 梁宁《真需求》独立开发需求研究与求真引擎：价值三元/分歧消弭/改变公式/生存模式
 │   └── pm-solo-builder/      # 独立开发者全流程闭环：约束过滤/证据分级/一页契约/单问题周冲刺/红队自检
 ├── .cursor/                  # 🔌 Cursor 适配层（软链接到 .agents/skills）
 ├── workspace/                # 🔒 本地生产工作台（已全局 gitignore，生产文档永不上传远程）
@@ -155,7 +157,7 @@ pm/
 
 ## 四、 内置 Agent 技能库分工与触发 (Skills Ecosystem)
 
-Agent 在处理具体任务时，应主动调用或对齐以下 13 大内置垂直技能（位于 `.agents/skills/`）：
+Agent 在处理具体任务时，应主动调用或对齐以下 14 大内置垂直技能（位于 `.agents/skills/`）：
 
 | 技能名称 | 核心能力与适用场景 | 关键约束与输出标准 | 对应指南（02-ai-skills） |
 | :--- | :--- | :--- | :--- |
@@ -172,6 +174,7 @@ Agent 在处理具体任务时，应主动调用或对齐以下 13 大内置垂�
 |**`pm-design-editor`**|Shopify 式 AI 设计编辑：草图/截图降维转译、DialKit 手感参数化调优与冷血减法“去 AI 味”。|严禁傲慢滚动劫持与不可打断动画；全屏只留 1 个主 CTA 与 1 个 Showstopper；调参完成后清理临时 HUD 面板。| `02-ai-skills/11-design-editor.md` |
 |**`pm-ux-audit`**|产品体验走查与 UAT 门禁：尼尔森十大可用性审计、四维边缘压测（空态/断网/超长词/375px）与微文案人话化。|P0 阻塞项一票否决（严禁放行静默失败或死胡同）；每条缺陷必须给出具体位置与可验收的修完标准。| `02-ai-skills/12-ux-audit.md` |
 |**`pm-release-gtm`**|发版护栏与 GTM：Go/No-Go 门禁、Feature Flag 渐进放量、60 秒熔断回滚预案与人话版 Changelog/首发包。|严禁无回滚方案直接全量；AI 业务强制检查限流与日配额防破产熔断；Changelog 禁止研发流水账。| `02-ai-skills/13-release-gtm.md` |
+|**`pm-true-demand`**|梁宁《真需求》落地独立开发：价值三元（功能/情绪/资产）、共识分歧消弭、贝克哈德改变公式与实然求真纠偏。|坚守实然求真，排查“匪兵甲”与“貂丁”死穴；严禁应然自嗨，锚定付费与行为改变。| `02-ai-skills/14-true-demand.md` |
 ### ⚡ 唤醒指令 (Slash Commands) 契约
 每个技能的 SKILL.md 均内置 **⚡ 快速唤醒 (Slash Commands)** 小节，与 `cli/src/skills-meta.mjs` 登记的 `slashCommands` 一一对应（由 harness 强制校验，严禁虚报）。通过 CLI 安装技能时会同步落盘 `.claude/commands/<cmd>.md` 与 `.cursor/commands/<cmd>.md` 指针文件（全局模式写 `~/.claude/commands/` 与 `~/.cursor/commands/`），在 Claude Code 中直接敲斜杠命令、在 Cursor 中通过命令菜单/@ 触发对应 SOP。
 
@@ -181,9 +184,9 @@ Agent 在处理具体任务时，应主动调用或对齐以下 13 大内置垂�
 - 交付与汇报时：联动 `pptx`、`docx`、`xlsx`、`pdf` 输出结构化排版交付物。
 
 ### 全生命周期交接链路 (Lifecycle Handoff Chain)
-13 大技能构成 **"市场 → 取证 → 需求 → 安全合规 → 原型 → 设计编辑 → 体验走查 → 发版护栏 → 指标 → 运营 → 客户成功 → 汇报 → 下一轮市场"** 完整闭环，每个技能的 SKILL.md 均内置指向下一阶段的交接指引（交接物 + 红线），跨阶段切换时按其中定义执行：
+14 大技能构成 **"市场 → 求真 → 取证 → 需求 → 安全合规 → 原型 → 设计编辑 → 体验走查 → 发版护栏 → 指标 → 运营 → 客户成功 → 汇报 → 下一轮市场"** 完整闭环，每个技能的 SKILL.md 均内置指向下一阶段的交接指引（交接物 + 红线），跨阶段切换时按其中定义执行：
 
-`pm-market-competitor` → `pm-user-insight` → `pm-prd-copilot` → `pm-security-compliance` → `pm-prototype-builder` → `pm-design-editor` → `pm-ux-audit` → `pm-release-gtm` → `pm-data-analyst` → `pm-operations` → `pm-customer-success` → `pm-report-polisher` → 回流 `pm-market-competitor`（侧向回流：`pm-customer-success` 的 Detractor 流失访谈证据回流 `pm-user-insight` 完成证据定级）；`pm-solo-builder` 为独立轨道主引擎，经兄弟技能联动地图接入链路任意阶段。
+`pm-market-competitor` → `pm-true-demand` → `pm-user-insight` → `pm-prd-copilot` → `pm-security-compliance` → `pm-prototype-builder` → `pm-design-editor` → `pm-ux-audit` → `pm-release-gtm` → `pm-data-analyst` → `pm-operations` → `pm-customer-success` → `pm-report-polisher` → 回流 `pm-market-competitor`（侧向回流：`pm-customer-success` 的 Detractor 流失访谈证据回流 `pm-user-insight` 完成证据定级）；`pm-true-demand`（梁宁真需求求真仲裁）与 `pm-solo-builder` 为独立轨道核心引擎，经兄弟技能联动地图接入链路任意阶段。
 ---
 
 ## 五、 标准工作流执行规范 (Standard Operating Procedures)

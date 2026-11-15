@@ -96,6 +96,7 @@ npx ai-native-pm list
 | **08. 产品运营与增长闭环** | [08-operations-growth.md](./02-ai-skills/08-operations-growth.md) | Claude Code, Cursor, Julius AI | **产品运营不分家**：AARRR 全漏斗单点打击、Owned/Earned/Paid 渠道矩阵与渠道评分台账、Onboarding 最短路径、Cohort 分段召回（带频控）、定价 A/B 与单位经济、病毒循环 K 因子 |
 | **09. 客户成功与流失挽留** | [09-customer-success.md](./02-ai-skills/09-customer-success.md) | Claude Code, Cursor, 飞书妙记 | 工单三层分流 (L0/L1/L2) 与自助化改造、取消挽留 Save Flow 状态机（一次点击红线）、NPS 不满者 72 小时访谈、支持黑洞 30% 红线与三选一裁决 |
 | **10. 安全合规需求产品化** | [10-security-compliance.md](./02-ai-skills/10-security-compliance.md) | Claude Code, Cursor | 数据四元组生命周期契约（分级/目的/保留/跨境）、GDPR/PIPL/CCPA 辖区约束映射、需求级 STRIDE 威胁登记、同意/删除反暗模式审查、独立开发者最小合规集 |
+| **14. 梁宁《真需求》求真指南** | [14-true-demand.md](./02-ai-skills/14-true-demand.md) | Claude Code, Cursor, Antigravity | **梁宁《真需求》商业闭环落地指南**：击碎应然自嗨，价值三元拆解（防匪兵甲与貂丁陷阱）、共识消弭（特性转属性/用户人设/改变公式推导）、独立开发极窄套利与求真仲裁 |
 
 ---
 
@@ -115,6 +116,7 @@ npx ai-native-pm list
 | **`pm-operations`** | 产品运营与增长闭环(产品运营不分家):AARRR 漏斗诊断、获客渠道矩阵、激活 Onboarding、留存召回、变现定价实验、病毒循环 (K 因子) 与合规红队 | `growth-ops` | *"我们的 7 日留存从 28% 掉到 19% 了,帮我定位漏损层并给出本周唯一运营动作"* 或 支持快捷指令:`/ops [漏斗数据]`、`/growth [渠道]`、`/retention [Cohort 矩阵]` |
 | **`pm-customer-success`** | 客户成功与支持体系:支持分层与自助拦截 (Deflection)、取消挽留流程 (Save Flow) 与反 Dark Pattern 红线、NPS/CSAT 不满者访谈、支持单位经济与支持黑洞裁决 | `customer-success` | *"我们的取消率连续三周上升,帮我设计一个体面的挽留流程并核算支持单位经济"* 或 支持快捷指令:`/cs [支持工单]`、`/save [取消流程]`、`/churn [流失数据]` |
 | **`pm-security-compliance`** | 安全合规需求产品化:数据分级与生命周期契约、隐私法规映射 (GDPR/PIPL/CCPA)、同意与删除流程、需求级 STRIDE 威胁建模、合规发布门禁与泄露响应 | `privacy-gdpr` | *"我们要出海欧洲并收集位置数据,帮我写数据分级契约与 GDPR 产品约束清单"* 或 支持快捷指令:`/compliance [功能]`、`/privacy [数据清单]`、`/datagovern [数据]` |
+| **`pm-true-demand`** | 梁宁《真需求》落地独立开发：价值三元（功能/情绪/资产）、共识三大分歧、改变公式与实然求真纠偏 | `true-demand` | 支持快捷指令：`/demand test [点子]`、`/demand value [解法]`、`/demand consensus [文案]`、`/demand model [商业点子]`、`/demand truth [假说]` |
 
 #### 🌐 推荐联动的通用开源生态技能 (Eco-Skills)
 在日常工作流中,本仓库的 10 大垂直 PM 技能可与以下通用生态技能协同组合:

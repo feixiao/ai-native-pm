@@ -116,6 +116,15 @@ export const SKILLS = [
     goldenTrigger: '/launch 为当前 V1.0 MVP 制定灰度发布门禁、60 秒回滚预案与人话版 Changelog',
     slashCommands: ['/launch', '/release flag'],
   },
+  {
+    id: 'pm-true-demand',
+    name: 'pm-true-demand',
+    title: '梁宁《真需求》独立开发需求研究与求真引擎',
+    desc: '基于梁宁《真需求》专为独立开发者打造：价值三元拆解（功能/情绪/资产）、共识三大分歧（特性转属性/用户人设/改变公式）、生存模式与实然求真',
+    category: 'Indie & Solo Builder',
+    goldenTrigger: '/demand test 帮我用梁宁《真需求》检验这个微SaaS点子，排查匪兵甲与貂丁陷阱',
+    slashCommands: ['/demand test', '/demand value', '/demand consensus', '/demand model', '/demand truth'],
+  },
 ];
 
 export const SKILL_MAP = new Map(SKILLS.map((s) => [s.id, s]));
