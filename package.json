@@ -1,0 +1,30 @@
+{
+  "name": "ai-native-pm",
+  "version": "0.1.0",
+  "description": "AI-Native PM Skills Toolkit & Installer for Cursor, Claude Code, Antigravity, and Codex",
+  "private": true,
+  "type": "module",
+  "bin": {
+    "ai-native-pm": "./cli/bin/cli.mjs"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/feixiao/ai-native-pm.git"
+  },
+  "author": "feixiao",
+  "license": "MIT",
+  "files": [
+    "cli/bin",
+    "cli/src",
+    "cli/skills",
+    "cli/package.json",
+    "cli/README.md"
+  ],
+  "scripts": {
+    "sync-skills": "node ./cli/scripts/sync-skills.mjs",
+    "test": "python3 harness/test_cli_e2e.py"
+  }
+}

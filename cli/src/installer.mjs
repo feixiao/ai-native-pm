@@ -14,7 +14,7 @@ export function getSourceSkillsDir() {
     return bundled;
   }
   // Fallback to repo root .agents/skills during development
-  const repoRootSkills = path.resolve(__dirname, '../../../.agents/skills');
+  const repoRootSkills = path.resolve(__dirname, '../../.agents/skills');
   if (fs.existsSync(repoRootSkills)) {
     return repoRootSkills;
   }

@@ -8,11 +8,31 @@
 
 怕在不同业务项目中使用时**上下文串味、缺少真实代码与架构感知**？无需克隆本仓库，在你的任意外部业务工程（Go / Python / React / Rust / C++ / Java 等）根目录下直接运行 `npx ai-native-pm`，3 秒将 100% 自包含的 PM Agent 技能注入本地！
 
+### 方式 1：通过 GitHub HTTPS 地址直接安装（推荐，无需 npm 发布）
+
+```bash
+# 方式 1A：npx 直接从 GitHub HTTPS 仓库安装（需 Node.js >= 18）
+npx --yes git+https://github.com/feixiao/ai-native-pm.git add --all       # 全量安装到当前项目
+npx --yes git+https://github.com/feixiao/ai-native-pm.git add --all -g    # 全局安装到本机所有项目
+npx --yes git+https://github.com/feixiao/ai-native-pm.git add pm-prd-copilot pm-solo-builder
+
+# 或全局安装 CLI 命令后长期复用
+npm install -g git+https://github.com/feixiao/ai-native-pm.git
+ai-native-pm add --all
+
+# 方式 1B：curl 一键脚本安装（支持 git 或无 git 下的 tarball 回退）
+curl -fsSL https://raw.githubusercontent.com/feixiao/ai-native-pm/main/install.sh | bash
+curl -fsSL https://raw.githubusercontent.com/feixiao/ai-native-pm/main/install.sh | bash -s -- --all -g
+curl -fsSL https://raw.githubusercontent.com/feixiao/ai-native-pm/main/install.sh | bash -s -- pm-prd-copilot pm-solo-builder
+```
+
+### 方式 2：通过 npm 包名安装（发布至 npm 后）
+
 ```bash
 # 🎯 交互式选择所需技能并安装到当前项目
 npx ai-native-pm add
 
-# 🚀 一键全量安装全部 10 款 PM 技能
+# 🚀 一键全量安装全部 14 款 PM 技能
 npx ai-native-pm add --all
 
 # 📌 按需单独安装特定技能（如仅安装 PRD 审查或 Solo Builder 闭环）

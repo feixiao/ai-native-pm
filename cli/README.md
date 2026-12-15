@@ -5,19 +5,19 @@
 Zero configuration. Install production-grade, self-contained Technical PM & Solo Builder agent skills into any codebase in 3 seconds.
 
 ```bash
-# Interactive skill selection in your current project
+# Install directly from GitHub HTTPS URL (no npm publish required)
+npx --yes git+https://github.com/feixiao/ai-native-pm.git add --all
+npx --yes git+https://github.com/feixiao/ai-native-pm.git add --all -g
+
+# Or install via curl script
+curl -fsSL https://raw.githubusercontent.com/feixiao/ai-native-pm/main/install.sh | bash
+curl -fsSL https://raw.githubusercontent.com/feixiao/ai-native-pm/main/install.sh | bash -s -- --all -g
+
+# Or via npm registry (once published)
 npx ai-native-pm add
-
-# Install all 10 PM skills in one click
 npx ai-native-pm add --all
-
-# Selectively install specific skills
 npx ai-native-pm add pm-prd-copilot pm-solo-builder
-
-# Install globally for all projects on your machine
 npx ai-native-pm add --all -g
-
-# List available skills & local installation status
 npx ai-native-pm list
 ```
 
